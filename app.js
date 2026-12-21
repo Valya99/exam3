@@ -31,7 +31,7 @@
   const state = { lang: 'en', currency: 'USD', leadRate: 40, prospectRate: 20, hover: 3, pointer: { x: 135, y: 149 } };
 
   // Chart geometry (SVG units == CSS px at the reference width)
-  const W = 478, H = 366, X0 = 24, PLOT_W = 437.5, TOP = 16, BOTTOM = 334, BAR_TOP = 22, BAR_AREA = 304;
+  const H = 366, X0 = 24, TOP = 16, BOTTOM = 334, BAR_TOP = 22, BAR_AREA = 304;
   const NS = 'http://www.w3.org/2000/svg';
 
   function el(name, attrs = {}, text) {
@@ -93,6 +93,7 @@
     // Chart
     const chart = $('chart');
     chart.innerHTML = '';
+    const W = Math.max(chart.clientWidth, 300), PLOT_W = W - 40.5;
     const svg = el('svg', { viewBox: `0 0 ${W} ${H}` });
     const max = Math.max(prospects, 1);
     const sx = v => X0 + v * PLOT_W / max;
@@ -215,6 +216,7 @@
     input.addEventListener('click', () => { try { input.showPicker(); } catch (_) { /* unsupported */ } });
   });
   ['revenue', 'aov'].forEach(id => $(id).addEventListener('input', render));
+  window.addEventListener('resize', render);
 
   initSlider('leadSlider', 'leadValue', 'leadRate');
   initSlider('prospectSlider', 'prospectValue', 'prospectRate');
