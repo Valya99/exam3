@@ -3,8 +3,6 @@
 html, body { min-height: 100%; }
 
 body {
-  --page-gap: clamp(0px, calc((100vw - 900px) * 0.25), 175px);
-  padding: var(--page-gap);
   font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
   color: #e3e7ee;
   background: linear-gradient(165deg, #111a29 0%, #19222f 55%, #1f2938 100%) fixed;
@@ -16,7 +14,6 @@ body {
   column-gap: 23px;
   padding: 0 18px 13px 10px;
   max-width: 1400px;
-  margin: 0 auto;
 }
 
 /* ---------- Sidebar ---------- */
