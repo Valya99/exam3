@@ -17,6 +17,14 @@
       monthNames: ['яну', 'фев', 'мар', 'апр', 'май', 'юни', 'юли', 'авг', 'сеп', 'окт', 'ное', 'дек'],
       currencies: { USD: 'Щатски долар', EUR: 'Евро', GBP: 'Британска лира', BGN: 'Български лев' },
     },
+    de: {
+      language: 'Sprache', currency: 'Währung', start: 'Kampagnenstart', end: 'Kampagnenende',
+      revenue: 'Gesamtumsatz', aov: 'Durchschn. Bestellwert', prospects: 'Interessenten', leads: 'Leads',
+      customers: 'Kunden', leadRate: 'Antwortquote der Leads', prospectRate: 'Antwortquote der Interessenten',
+      months: 'Monate', people: 'Personen', month: 'Monat',
+      monthNames: ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'],
+      currencies: { USD: 'US-Dollar', EUR: 'Euro', GBP: 'Britisches Pfund', BGN: 'Bulgarischer Lew' },
+    },
   };
   const SYMBOLS = { USD: '$', EUR: '€', GBP: '£', BGN: 'лв.' };
   const FLAGS = {
@@ -25,6 +33,8 @@
       '<rect width="9" height="7" fill="#3c4f9b"/></svg>',
     bg: '<svg viewBox="0 0 19 13"><rect width="19" height="13" fill="#fff"/>' +
       '<rect y="4.33" width="19" height="4.34" fill="#00966e"/><rect y="8.67" width="19" height="4.33" fill="#d62612"/></svg>',
+          de: '<svg viewBox="0 0 19 13"><rect width="19" height="4.34" fill="#111"/>' +
+            '<rect y="4.33" width="19" height="4.34" fill="#d62612"/><rect y="8.67" width="19" height="4.33" fill="#ffce00"/></svg>',
   };
 
   const $ = id => document.getElementById(id);
