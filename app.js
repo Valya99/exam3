@@ -93,7 +93,7 @@
     // Chart
     const chart = $('chart');
     chart.innerHTML = '';
-    const W = Math.max(chart.clientWidth, 300), PLOT_W = W - 40.5;
+    const W = Math.max(chart.clientWidth, 200), PLOT_W = W - 40.5;
     const svg = el('svg', { viewBox: `0 0 ${W} ${H}` });
     const max = Math.max(prospects, 1);
     const sx = v => X0 + v * PLOT_W / max;
