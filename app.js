@@ -38,7 +38,7 @@
   };
 
   const $ = id => document.getElementById(id);
-  const state = { lang: 'en', currency: 'USD', leadRate: 40, prospectRate: 20, hover: 3, pointer: { x: 135, y: 149 } };
+  const state = { lang: 'bg', currency: 'USD', leadRate: 40, prospectRate: 20, hover: 3, pointer: { x: 135, y: 149 } };
 
   // Chart geometry (SVG units == CSS px at the reference width)
   const H = 366, X0 = 24, TOP = 16, BOTTOM = 334, BAR_TOP = 22, BAR_AREA = 304;
